@@ -48,10 +48,10 @@ export default function StarRating({
         {messages.length === maxStar
           ? messages[hoverRating ? hoverRating - 1 : rating - 1]
           : hoverRating
-          ? hoverRating
-          : rating
-          ? rating
-          : ""}
+            ? hoverRating
+            : rating
+              ? rating
+              : ""}
       </p>
     </div>
   );
